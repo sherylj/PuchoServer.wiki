@@ -31,3 +31,7 @@ POST |  /answers/ | N/A |Content-Type:application/json, X-AUTH-TOKEN: "auth-toke
  GET |  /areas | N/A |N/A |N/A|{"data":[{"id":...}]}
  GET |  /questions | skillName (E.g. ?skillName=Databases)- Optional | X-AUTH-TOKEN: "auth-token" |n/a| {"data":[{"id":1...}]}
  GET | /answers | questionId (E.g. ?questionId=1)- Optional |X-AUTH-TOKEN: "auth-token" |n/a|{"data":[{"id":1...}]}
+
+
+---------
+--------
