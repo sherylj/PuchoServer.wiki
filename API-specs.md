@@ -22,8 +22,9 @@ POST |  /answers/ | N/A |Content-Type:application/json, X-AUTH-TOKEN: "auth-toke
 ---------
 **GET Requests**
 
- Request  |    URL    | Query Parameters | Header | JSON Body | Response
-----------|:-------------:|------:|---------:|-------------:|
+
+ Request  |    URL    | Query Parameters | Header | JSON Body | Response |
+----------|:-------------:|------:|---------:|-------------------:|
  GET | /users | username (E.g. /users?username=sherylj)- Optional | N/A | N/A| N/A | {"boolean":1}
  GET | /languages |  N/A | n/a |N/A| {"data":[{"id":...}]}
  GET | /professions | N/A |N/A |N/A|{"data":[{"id":...}]}
